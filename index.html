@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2NY Media - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="upper-box">
+        <h1 class="company-name">2NY Media Co.</h1>
+        <nav>
+            <a href="index2.html" class="nav-link">Journey</a>
+            <a href="index3.html" class="nav-link">Evaluation</a>
+        </nav>
+    </header>
+
+    <main class="content-section">
+        <div class="blurry-container">
+            <h1 class="main-header">2NY Media</h1>
+            <div class="circular-links">
+                <a href="index2.html" class="circular-link journey-link">Journey</a>
+                <a href="index3.html" class="circular-link evaluation-link">Evaluation</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="lower-box">
+        <a href="#" class="social-link">Facebook</a>
+        <a href="#" class="social-link">Instagram</a>
+        <a href="#" class="social-link">Twitter</a>
+        <a href="#" class="social-link">Tiktok</a>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const circularLinks = document.querySelectorAll('.circular-link');
+            circularLinks.forEach((link, index) => {
+                setTimeout(() => {
+                    link.style.opacity = '1';
+                    link.style.transform = 'scale(1)';
+                }, 300 * (index + 1));
+            });
+            const content = document.querySelector('.blurry-container');
+            content.style.opacity = '1';
+            content.style.transform = 'translateY(0)';
+        });
+    </script>
+</body>
+</html>
